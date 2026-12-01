@@ -38,4 +38,6 @@ Thumbs.db
 # Cache
 # =========================
 .cache/
-.eslintcache
+.eslintcachebackend/.env
+
+backend/.env
