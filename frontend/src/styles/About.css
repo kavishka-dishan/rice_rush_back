@@ -1,0 +1,151 @@
+.about-page {
+  background: #fffaf5;
+  color: #17213a;
+}
+
+.about-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Hero */
+
+.about-hero {
+  padding: 90px 0;
+  text-align: center;
+  background: #fff3e8;
+}
+
+.about-tag,
+.about-small-title {
+  color: #f97316;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.about-hero h1 {
+  font-size: 52px;
+  margin: 15px 0;
+}
+
+.about-hero h1 span,
+.about-story-content h2 span {
+  color: #f97316;
+}
+
+.about-hero p {
+  max-width: 650px;
+  margin: 0 auto;
+  color: #667085;
+  line-height: 1.7;
+}
+
+/* Story */
+
+.about-story {
+  padding: 90px 0;
+}
+
+.about-story-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.about-story-content h2 {
+  font-size: 38px;
+  line-height: 1.2;
+  margin: 15px 0 25px;
+}
+
+.about-story-content p {
+  color: #667085;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+.about-story-image img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+/* Values */
+
+.about-values {
+  padding: 80px 0;
+  background: #f8fafc;
+}
+
+.about-section-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.about-section-heading span {
+  color: #f97316;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.about-section-heading h2 {
+  font-size: 36px;
+  margin-top: 10px;
+}
+
+.about-values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.about-value-card {
+  background: white;
+  padding: 35px;
+  border-radius: 16px;
+  text-align: center;
+  border: 1px solid #e5e7eb;
+}
+
+.about-value-icon {
+  width: 55px;
+  height: 55px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: #fff3e8;
+  color: #f97316;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+}
+
+.about-value-card h3 {
+  margin-bottom: 12px;
+}
+
+.about-value-card p {
+  color: #667085;
+  line-height: 1.6;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .about-hero h1 {
+    font-size: 38px;
+  }
+
+  .about-story-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-values-grid {
+    grid-template-columns: 1fr;
+  }
+}

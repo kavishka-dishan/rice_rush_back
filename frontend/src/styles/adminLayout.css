@@ -1,0 +1,160 @@
+.admin-layout {
+  min-height: 100vh;
+  display: flex;
+  background: #f5f6f8;
+}
+
+.admin-sidebar {
+  width: 240px;
+  min-height: 100vh;
+  background: #1f2937;
+  color: #fff;
+  padding: 24px 16px;
+  position: fixed;
+  left: 0;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-logo {
+  padding: 0 12px 28px;
+  border-bottom: 1px solid #374151;
+}
+
+.admin-logo h2 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.admin-logo span {
+  display: block;
+  margin-top: 5px;
+  color: #9ca3af;
+  font-size: 13px;
+}
+
+.admin-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 24px;
+}
+
+.admin-nav a,
+.view-store,
+.admin-logout {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  box-sizing: border-box;
+  color: #d1d5db;
+  text-decoration: none;
+  padding: 12px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  text-align: left;
+  transition: 0.2s;
+}
+
+.admin-nav a span,
+.view-store span,
+.admin-logout span {
+  width: 20px;
+  text-align: center;
+  font-size: 16px;
+}
+
+.admin-nav a:hover,
+.view-store:hover,
+.admin-logout:hover {
+  background: #374151;
+  color: #fff;
+}
+
+.admin-nav a.active {
+  background: #f59e0b;
+  color: #fff;
+}
+
+.admin-sidebar-bottom {
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 1px solid #374151;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.admin-content {
+  flex: 1;
+  margin-left: 240px;
+  padding: 30px;
+  min-width: 0;
+}
+
+@media (max-width: 768px) {
+  .admin-sidebar {
+    width: 200px;
+  }
+
+  .admin-content {
+    margin-left: 200px;
+    padding: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .admin-sidebar {
+    width: 70px;
+    padding: 20px 10px;
+  }
+
+  .admin-logo {
+    padding: 0 4px 20px;
+    text-align: center;
+  }
+
+  .admin-logo h2 {
+    font-size: 15px;
+  }
+
+  .admin-logo span {
+    display: none;
+  }
+
+  .admin-nav {
+    margin-top: 20px;
+  }
+
+  .admin-nav a,
+  .view-store,
+  .admin-logout {
+    justify-content: center;
+    padding: 12px 8px;
+  }
+
+  .admin-nav a span,
+  .view-store span,
+  .admin-logout span {
+    margin: 0;
+  }
+
+  .admin-nav a {
+    font-size: 0;
+  }
+
+  .view-store,
+  .admin-logout {
+    font-size: 0;
+  }
+
+  .admin-content {
+    margin-left: 70px;
+    padding: 15px;
+  }
+}
