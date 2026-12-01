@@ -1,12 +1,13 @@
+
 const multer = require("multer");
 const path = require("path");
 const fs = require("fs");
 
-const uploadFolder = path.join(
-  process.cwd(),
-  "uploads",
-  "foods"
-);
+// Local: backend/uploads/foods
+// Vercel: /tmp/uploads/foods (temporary writable folder)
+const uploadFolder = process.env.VERCEL
+  ? path.join("/tmp", "uploads", "foods")
+  : path.join(process.cwd(), "uploads", "foods");
 
 if (!fs.existsSync(uploadFolder)) {
   fs.mkdirSync(uploadFolder, {
